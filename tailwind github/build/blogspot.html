@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Preview</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <h2 class="text-3xl font-bold text-center mb-10">Latest Blog Posts</h2>
+
+    <!-- Grid Blog -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <img src="/img/tailwind.jpg" alt="Blog" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-semibold mb-2">Belajar Tailwind CSS</h3>
+          <p class="text-gray-600 mb-4">Tailwind CSS adalah framework utility-first yang memudahkan membuat UI modern.</p>
+          <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <img src="/img/psikologis.jpeg" alt="Blog" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-semibold mb-2">Tips Produktivitas Mahasiswa</h3>
+          <p class="text-gray-600 mb-4">Beberapa trik sederhana agar belajar jadi lebih fokus dan efisien setiap hari.</p>
+          <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition">
+        <img src="/img/website.jpeg" alt="Blog" class="w-full h-48 object-cover">
+        <div class="p-5">
+          <h3 class="text-xl font-semibold mb-2">Membangun Website Modern</h3>
+          <p class="text-gray-600 mb-4">Panduan singkat membangun website modern dengan HTML, Tailwind, dan JavaScript.</p>
+          <a href="#" class="text-blue-600 font-medium hover:underline">Read More →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="stylesheet" href="input.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Sirhan Muzaffar</title>
+
+  <!-- Link Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Link font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body class="font-['Roboto'] bg-gray-100 text-gray-800">
+
+  <!-- Hero Section -->
+  <header class="bg-gray-900 text-white text-center py-10">
+    <h1 class="text-4xl font-bold tracking-wide">Sirhan</h1>
+    <img src="/img/sirhan.jpg" alt="Foto Sirhan" class="mx-auto mt-6 rounded-full shadow-lg w-48 h-48 object-cover"/>
+  </header>
+  
+  <!-- About Me -->
+  <section class="bg-yellow-400 mt-6 p-8 rounded-xl max-w-3xl mx-auto shadow-lg">
+    <a href="https://www.instagram.com/sirhan_19z/?next=%2F" target="_blank" class="text-blue-700 underline">Instagram</a>
+    <h2 class="text-2xl font-bold mt-4">Tentang Saya</h2>
+    <hr class="border-gray-700 my-2">
+    <p class="mt-2 text-lg">Saya adalah seorang pengembang web yang bersemangat membangun solusi digital yang berdampak. Berpengalaman di berbagai proyek dengan teknologi web modern.</p>
+  </section>
+
+  <!-- Project Gallery -->
+  <h2 class="text-center text-3xl font-bold mt-10 mb-6">Galeri Proyek</h2>
+  <section class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-5xl mx-auto px-6">
+    <figure class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <img src="/img/Masjid-Istiqlal.jpg" alt="Proyek 1" class="w-full h-64 object-cover"/>
+      <figcaption class="p-4 text-center font-semibold">Masjid Istiqlal</figcaption>
+    </figure>
+    <figure class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <img src="/img/titanic.jpg" alt="Proyek 2" class="w-full h-64 object-cover"/>
+      <figcaption class="p-4 text-center font-semibold">Masterpiece</figcaption>
+    </figure>
+    <figure class="bg-white shadow-lg rounded-lg overflow-hidden">
+      <img src="/img/the louvre.jpg" alt="Proyek 3" class="w-full h-64 object-cover"/>
+      <figcaption class="p-4 text-center font-semibold">The Louvre Museum</figcaption>
+    </figure>
+  </section>
+
+  <!-- Contact Form -->
+  <div class="max-w-3xl mx-auto mt-12 bg-white shadow-lg rounded-xl p-8">
+    <h2 class="text-2xl font-bold mb-4">Kontak Saya</h2>
+    <form action="#" method="post" class="space-y-4">
+      <div>
+        <label for="nama" class="block font-semibold">Nama:</label>
+        <input type="text" id="nama" name="nama" required class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="email" class="block font-semibold">Email:</label>
+        <input type="email" id="email" name="email" required class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+      <div>
+        <label for="pesan" class="block font-semibold">Pesan:</label>
+        <textarea id="pesan" name="pesan" rows="5" required class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+      </div>
+      <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-lg shadow hover:bg-blue-700">Kirim</button>
+    </form>
+  </div>
+
+  <!-- List Contact -->
+  <section class="max-w-4xl mx-auto mt-12">
+    <table class="w-full border border-gray-300 shadow-lg rounded-lg overflow-hidden">
+      <thead class="bg-gray-800 text-white">
+        <tr>
+          <th class="p-3">No</th>
+          <th class="p-3">Nama</th>
+          <th class="p-3">Email</th>
+          <th class="p-3">Pesan</th>
+        </tr>
+      </thead>
+      <tbody class="text-center">
+        <tr class="border-t">
+          <td class="p-3">1</td>
+          <td class="p-3">Sirhan</td>
+          <td class="p-3">sirhanmuzaffar2020@gmail.com</td>
+          <td class="p-3">Tinggalkan pesan</td>
+        </tr>
+        <tr class="border-t bg-gray-100">
+          <td class="p-3">2</td>
+          <td class="p-3">Sirhan</td>
+          <td class="p-3">sirhanmuzaffar2020@gmail.com</td>
+          <td class="p-3">Tinggalkan pesan</td>
+        </tr>
+        <tr class="border-t">
+          <td class="p-3">3</td>
+          <td class="p-3">Sirhan</td>
+          <td class="p-3">sirhanmuzaffar2020@gmail.com</td>
+          <td class="p-3">Tinggalkan pesan</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-4 mt-12">
+    <p>&copy; 2025 Febryan. Seluruh hak cipta dilindungi.</p>
+  </footer>
+
+</body>
+</html>
