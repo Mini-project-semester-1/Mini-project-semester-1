@@ -58,7 +58,7 @@ height: 45px;
 /* jumbotron */
 
 header{
-    background: url("/bg-header.jpeg");
+    background: url("/Template-website-portofolio/bg-header.jpeg");
     height: 100vh;
     background-position: center center;
     background-size: cover;

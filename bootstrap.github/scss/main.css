@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins");
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --primary-color: #7839F3;
+}
+
+.navbar {
+  height: 100px;
+}
+.navbar .container .navbar-brand img {
+  width: 186px;
+  height: 42px;
+}
+.navbar .container .navbar-collapse {
+  margin-left: 51px;
+}
+
+.navbar-collapse {
+  margin-left: 51px;
+}
+.navbar-collapse .navbar-nav .nav-item {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  margin-right: 30px;
+}
+.navbar-collapse .navbar-nav .nav-item .active {
+  color: var(--primary-color);
+}
+.navbar-collapse .navbar-nav :hover {
+  color: var(--primary-color);
+}
+.d-flex {
+  .btn-outline{
+    background-color: #F5EFFF;
+    width: 130px;
+    height: 45px;
+    top: 28px;
+    left: 1061px;
+    border-radius: 47px;
+    
+
+
+  }
+  .btn-primary {
+    width: 130px;
+    height: 45px;
+    top: 28px;
+    left: 1200px;
+    border-radius: 47px;
+    color: #fff;
+    background-color: #7839F3;
+  }
+}
+
+.learn-from-expert{
+  margin-top: 80px;
+  .row {
+
+  }
+    .sisi-kiri {
+      span {
+        font-weight: 600;
+        color: #31b380;
+      }
+        p{
+          margin-top: 20px;
+          width: 379px;
+          height: 60px;
+          top: 437px;
+          left: 162px;
+          font-size: 16px;
+          line-height: 30px;
+          color: #5B5575
+
+        }
+      }
+
+h1{
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 42;
+}
+  .journey-today{
+    font-weight: 600;
+    font-size: 42px;
+    color:#7839F3;
+  }
+}
+    
+button{
+  width:150px;
+  color:#7839F3;
+  
+}
+      

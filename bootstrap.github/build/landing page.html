@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page Produk</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- DaisyUI (untuk carousel & komponen siap pakai) -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-indigo-600">MyPortfolio</div>
+      <ul class="hidden md:flex space-x-6">
+        <li><a href="#hero" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#features" class="hover:text-indigo-600">Fitur</a></li>
+        <li><a href="#testimonials" class="hover:text-indigo-600">Testimonial</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600">Kontak</a></li>
+      </ul>
+      <button class="md:hidden text-2xl">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-28 pb-16 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+      <!-- Teks -->
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          Bangun <span class="text-indigo-600">Brand Anda</span> dengan Website Profesional
+        </h1>
+        <p class="text-gray-600 mb-6">
+          Solusi modern untuk bisnis Anda, cepat, mudah, dan sesuai kebutuhan.
+        </p>
+        <a href="#features" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 transition">
+          Lihat Fitur
+        </a>
+      </div>
+      <!-- Gambar -->
+      <div class="flex-1">
+        <img src="/bootstrap.github/image/website.jpg" alt="Hero Image" class="rounded-xl shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- Fitur Produk -->
+  <section id="features" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-12">Fitur Unggulan</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <!-- Card 1 -->
+        <div class="bg-gray-50 shadow-md rounded-xl p-6 hover:shadow-lg transition">
+          <img src="" alt="Fitur 1" class="mx-auto mb-4">
+          <h3 class="text-xl font-semibold mb-2">Cepat & Responsif</h3>
+          <p class="text-gray-600">Website ringan, mobile-friendly, dan mudah diakses.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="bg-gray-50 shadow-md rounded-xl p-6 hover:shadow-lg transition">
+          <img src="https://via.placeholder.com/100" alt="Fitur 2" class="mx-auto mb-4">
+          <h3 class="text-xl font-semibold mb-2">Desain Modern</h3>
+          <p class="text-gray-600">Tampilan menarik sesuai tren terkini.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="bg-gray-50 shadow-md rounded-xl p-6 hover:shadow-lg transition">
+          <img src="https://via.placeholder.com/100" alt="Fitur 3" class="mx-auto mb-4">
+          <h3 class="text-xl font-semibold mb-2">Mudah Dikelola</h3>
+          <p class="text-gray-600">Konten bisa diubah dengan mudah tanpa ribet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Carousel -->
+  <section id="testimonials" class="py-16 bg-gray-100">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Apa Kata Klien</h2>
+      <div class="carousel w-full rounded-box shadow-lg">
+        <!-- Slide 1 -->
+        <div id="slide1" class="carousel-item relative w-full">
+          <div class="bg-white p-8 rounded-xl shadow w-full">
+            <p class="text-lg italic text-gray-700 mb-4">
+              "Layanan cepat, website responsif, hasil sesuai ekspektasi!"
+            </p>
+            <h3 class="font-semibold">- Andi, CEO Startup</h3>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-2 right-2 top-1/2">
+            <a href="#slide3" class="btn btn-circle">❮</a> 
+            <a href="#slide2" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div id="slide2" class="carousel-item relative w-full">
+          <div class="bg-white p-8 rounded-xl shadow w-full">
+            <p class="text-lg italic text-gray-700 mb-4">
+              "Desain modern dan tim support sangat membantu!"
+            </p>
+            <h3 class="font-semibold">- Siti, UMKM</h3>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-2 right-2 top-1/2">
+            <a href="#slide1" class="btn btn-circle">❮</a> 
+            <a href="#slide3" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div id="slide3" class="carousel-item relative w-full">
+          <div class="bg-white p-8 rounded-xl shadow w-full">
+            <p class="text-lg italic text-gray-700 mb-4">
+              "Proses mudah, hasil memuaskan, recommended!"
+            </p>
+            <h3 class="font-semibold">- Budi, Freelancer</h3>
+          </div>
+          <div class="absolute flex justify-between transform -translate-y-1/2 left-2 right-2 top-1/2">
+            <a href="#slide2" class="btn btn-circle">❮</a> 
+            <a href="#slide1" class="btn btn-circle">❯</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10">Hubungi Kami</h2>
+      <form class="space-y-6 bg-gray-50 p-8 rounded-xl shadow">
+        <div>
+          <label class="block mb-2 font-semibold">Nama</label>
+          <input type="text" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-semibold">Email</label>
+          <input type="email" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-semibold">Pesan</label>
+          <textarea rows="4" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 transition">
+          Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 mt-10">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>&copy; 2025 MyPortfolio. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-indigo-400">Facebook</a>
+        <a href="#" class="hover:text-indigo-400">Twitter</a>
+        <a href="#" class="hover:text-indigo-400">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
